@@ -186,4 +186,4 @@ See `addons/enhance_save_system/docs/migration_2_0.md` when updating from 1.1.1.
 
 ## License
 
-MIT License
+MITNC-1.0 (MIT + No Claude)
